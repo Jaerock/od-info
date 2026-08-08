@@ -1,0 +1,8 @@
+services:
+  od-info:
+    build:
+      context: .
+    image: od-info:local
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
